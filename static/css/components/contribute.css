@@ -1233,11 +1233,8 @@ textarea.contrib-input {
   gap: var(--spacing-stack-sm);
 }
 
-/* Darker and heavier than the shared overline, so the side column has an anchor beside the project title. */
 .contrib-projects > .contrib-overline {
   padding-inline: var(--menu-row-padding-inline);
-  color: var(--color-text);
-  font-weight: var(--font-weight-semibold);
 }
 
 .contrib-projects__list {
